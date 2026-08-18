@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文人味编辑器"
+  short_description: "保留事实与个人声音，清理中文文章的模板化 AI 腔"
+  default_prompt: "请在不编造事实或经历的前提下，编辑这段中文，使它更具体、自然，并保留作者原有声音。"
